@@ -1,0 +1,227 @@
+[
+  {
+    "code": 10000000,
+    "path": "Pet Care/Food",
+    "definition": "Includes all products intended for the care, feeding, and wellbeing of domestic pets and companion animals. Covers pet food, treats, supplements, grooming products, pet hygiene items, habitats, and pet accessories. Excludes live animals and veterinary healthcare products."
+  },
+  {
+    "code": 11000000,
+    "path": "Industrial Fluid Pumps/Systems",
+    "definition": "Includes industrial-grade pumps, fluid handling systems, and related components designed for moving, controlling, or processing liquids and gases in commercial or industrial settings. Covers centrifugal pumps, diaphragm pumps, hydraulic systems, and associated fittings."
+  },
+  {
+    "code": 12000000,
+    "path": "Tobacco/Cannabis",
+    "definition": "Includes all tobacco-based and cannabis-based products intended for consumption, as well as related smoking accessories and supplies. Covers cigarettes, cigars, pipe tobacco, rolling papers, cannabis products, vaping devices, and associated consumables."
+  },
+  {
+    "code": 13000000,
+    "path": "Pest/Plant Control Products",
+    "definition": "Includes products used to control, repel, or kill pests and products specifically designed to manage plant health, enhance growth, or address plant-related issues."
+  },
+  {
+    "code": 14000000,
+    "path": "Lighting",
+    "definition": "Includes all products designed to provide artificial illumination for residential, commercial, or industrial use. Covers light bulbs, lamps, luminaires, light fixtures, LED systems, and lighting accessories such as dimmers, timers, and lampshades. Excludes vehicle-specific lighting."
+  },
+  {
+    "code": 47000000,
+    "path": "Cleaning/Hygiene Products",
+    "definition": "All products that are used to clean or improve hygiene including suppliers and dispensers for cleaning / hygiene products. Excludes products used for Personal Hygiene."
+  },
+  {
+    "code": 50000000,
+    "path": "Food/Beverage",
+    "definition": "Includes all food and drink products intended for human consumption. Covers fresh, frozen, canned, dried, and prepared foods, as well as beverages including water, juices, soft drinks, alcoholic drinks, and hot beverages. Excludes pet food and animal feed."
+  },
+  {
+    "code": 51000000,
+    "path": "Healthcare",
+    "definition": "Includes products and devices intended for the prevention, diagnosis, treatment, or management of medical conditions and overall health. Covers over-the-counter medicines, medical devices, first aid supplies, health monitoring equipment, mobility aids, and therapeutic products. Excludes beauty and personal care products."
+  },
+  {
+    "code": 53000000,
+    "path": "Beauty/Personal Care/Hygiene",
+    "definition": "Includes all products intended for personal grooming, beauty enhancement, and individual hygiene. Covers skincare, haircare, cosmetics, fragrances, oral care, deodorants, shaving products, and personal hygiene items such as soaps and body washes. Excludes household cleaning and medical healthcare products."
+  },
+  {
+    "code": 58000000,
+    "path": "Cross Segment",
+    "definition": "Includes products and items that span multiple classification segments and cannot be exclusively assigned to a single category. Covers multi-purpose products, bundled assortments, variety packs, and items with cross-category functionality."
+  },
+  {
+    "code": 60000000,
+    "path": "Textual/Printed/Reference Materials",
+    "definition": "Includes all printed and textual publications intended for reading, reference, or educational purposes. Covers books, magazines, newspapers, journals, maps, atlases, calendars, directories, and other printed reference materials in both physical and digital formats."
+  },
+  {
+    "code": 61000000,
+    "path": "Music",
+    "definition": "Includes all music-related products such as recorded music in physical and digital formats, musical instruments, instrument accessories, sheet music, and music-related equipment. Covers CDs, vinyl records, digital downloads, guitars, keyboards, drums, and associated accessories."
+  },
+  {
+    "code": 62000000,
+    "path": "Stationery/Office Machinery/Occasion Supplies",
+    "definition": "Includes products used for writing, office administration, and occasion-related events. Covers pens, pencils, paper, notebooks, envelopes, printers, copiers, shredders, laminators, as well as greeting cards, gift wrapping, party decorations, and seasonal occasion supplies."
+  },
+  {
+    "code": 63000000,
+    "path": "Footwear",
+    "definition": "Includes all types of shoes and foot-covering products for men, women, and children. Covers casual shoes, formal shoes, athletic shoes, boots, sandals, slippers, and specialty footwear. Also includes footwear accessories such as insoles, laces, and shoe care products."
+  },
+  {
+    "code": 64000000,
+    "path": "Personal Accessories",
+    "definition": "Includes wearable items and carried accessories that complement personal attire. Covers jewelry, watches, bags, wallets, belts, scarves, gloves, hats, sunglasses, umbrellas, and other fashion accessories. Excludes clothing and footwear."
+  },
+  {
+    "code": 65000000,
+    "path": "Computing",
+    "definition": "Includes all computer hardware, software, and related peripherals for personal and professional use. Covers desktop computers, laptops, tablets, monitors, keyboards, mice, printers, storage devices, networking equipment, and computer software."
+  },
+  {
+    "code": 66000000,
+    "path": "Communications",
+    "definition": "Includes devices and equipment used for electronic communication. Covers mobile phones, smartphones, landline telephones, two-way radios, pagers, communication accessories such as headsets and phone cases, and related networking and connectivity products."
+  },
+  {
+    "code": 67000000,
+    "path": "Clothing",
+    "definition": "Includes all garments and apparel worn on the body for men, women, and children. Covers tops, bottoms, dresses, outerwear, underwear, sleepwear, swimwear, uniforms, and specialty clothing. Excludes footwear and personal accessories."
+  },
+  {
+    "code": 68000000,
+    "path": "Audio Visual/Photography",
+    "definition": "Includes electronic devices and equipment used for audio playback, video playback, recording, and photography. Covers televisions, speakers, headphones, cameras, camcorders, projectors, media players, and associated accessories such as lenses, tripods, and memory cards."
+  },
+  {
+    "code": 70000000,
+    "path": "Arts/Crafts/Needlework",
+    "definition": "All products that are used to any creative activities that involve making things by hand or by using simple tools. Includes products for pottery, woodworking, jewelry-making, weaving, knitting, crochet, sewing, painting and sculpting."
+  },
+  {
+    "code": 71000000,
+    "path": "Sports Equipment",
+    "definition": "Includes all equipment, gear, and accessories designed for athletic activities, sports training, and physical exercise. Covers equipment for team sports, individual sports, fitness training, water sports, winter sports, and outdoor recreation. Excludes camping-specific products and sportswear clothing."
+  },
+  {
+    "code": 72000000,
+    "path": "Home Appliances",
+    "definition": "Includes electrical and mechanical devices designed for household tasks and domestic use. Covers large appliances such as washing machines, dryers, refrigerators, and dishwashers, as well as small appliances such as irons, vacuum cleaners, and air purifiers. Excludes kitchen-specific appliances and computing equipment."
+  },
+  {
+    "code": 73000000,
+    "path": "Kitchenware and Tableware",
+    "definition": "Includes all utensils, tools, cookware, bakeware, and serving items used for food preparation, cooking, and dining. Covers pots, pans, knives, cutting boards, kitchen gadgets, dinnerware, glassware, cutlery, and table accessories. Also includes small kitchen appliances such as blenders, toasters, and coffee makers."
+  },
+  {
+    "code": 74000000,
+    "path": "Camping",
+    "definition": "Includes all products and equipment specifically designed for camping, hiking, and outdoor overnight activities. Covers tents, sleeping bags, camping furniture, portable stoves, coolers, backpacks, and other outdoor survival and comfort gear."
+  },
+  {
+    "code": 75000000,
+    "path": "Household/Office Furniture/Furnishings",
+    "definition": "Includes all furniture and furnishing items for residential homes and office environments. Covers sofas, beds, tables, chairs, desks, shelving, cabinets, curtains, rugs, cushions, and decorative home accessories. Excludes garden furniture and commercial industrial furniture."
+  },
+  {
+    "code": 77000000,
+    "path": "Vehicle",
+    "definition": "Includes all types of vehicles and vehicle-related products for personal and commercial transportation. Covers cars, motorcycles, bicycles, boats, caravans, vehicle parts, replacement components, maintenance products, and vehicle accessories. Excludes industrial machinery and heavy construction vehicles."
+  },
+  {
+    "code": 78000000,
+    "path": "Electrical Supplies",
+    "definition": "Includes all electrical components, wiring, and installation materials used for electrical systems in residential, commercial, and industrial settings. Covers cables, wires, sockets, switches, circuit breakers, fuses, conduits, connectors, and electrical installation accessories."
+  },
+  {
+    "code": 79000000,
+    "path": "Plumbing/Heating/Ventilation/Air Conditioning",
+    "definition": "Includes all products and components related to plumbing systems, heating systems, ventilation, and air conditioning (HVAC). Covers pipes, fittings, valves, taps, radiators, boilers, heat pumps, fans, air conditioning units, and ductwork components."
+  },
+  {
+    "code": 80000000,
+    "path": "Tools/Equipment",
+    "definition": "Includes hand tools, power tools, and general-purpose equipment used for construction, repair, maintenance, and DIY tasks. Covers drills, saws, hammers, screwdrivers, wrenches, measuring instruments, and power tool accessories. Excludes garden-specific tools and industrial machinery."
+  },
+  {
+    "code": 81000000,
+    "path": "Lawn/Garden Supplies",
+    "definition": "Includes all products and supplies used for the maintenance and enhancement of lawns, gardens, and outdoor landscapes. Covers lawnmowers, garden tools, watering equipment, soil, mulch, fertilizers, planters, garden furniture, and outdoor decorative items. Excludes horticulture plants and crops."
+  },
+  {
+    "code": 83000000,
+    "path": "Building Products",
+    "definition": "Includes all materials and products used in the construction, renovation, and structural maintenance of buildings. Covers bricks, timber, cement, concrete, insulation, roofing materials, flooring, wall coverings, adhesives, sealants, and structural hardware."
+  },
+  {
+    "code": 84000000,
+    "path": "Tool Storage/Workshop Aids",
+    "definition": "Includes products designed for organizing, storing, and transporting tools, as well as workshop accessories that support efficient workspaces. Covers toolboxes, tool chests, pegboards, workbenches, vices, clamps, and workshop lighting."
+  },
+  {
+    "code": 85000000,
+    "path": "Safety/Protection - DIY",
+    "definition": "Includes personal protective equipment and safety products intended for use during do-it-yourself (DIY) and home improvement tasks. Covers safety goggles, ear protection, dust masks, work gloves, knee pads, hard hats, and hi-visibility clothing for non-professional use."
+  },
+  {
+    "code": 86000000,
+    "path": "Toys/Games",
+    "definition": "Includes all products designed for play, entertainment, and recreational amusement for children and adults. Covers action figures, dolls, building sets, board games, card games, puzzles, electronic toys, educational toys, outdoor play equipment, and video games."
+  },
+  {
+    "code": 87000000,
+    "path": "Fluids/Fuels/Gases",
+    "definition": "Includes liquid, gaseous, and fluid-based products used as energy sources, solvents, or chemical agents. Covers petrol, diesel, heating oil, natural gas, propane, butane, industrial solvents, and specialty fluids. Excludes lubricants and food-grade liquids."
+  },
+  {
+    "code": 88000000,
+    "path": "Lubricants",
+    "definition": "Includes all lubricating products designed to reduce friction, protect surfaces, or facilitate smooth mechanical operation. Covers motor oils, greases, gear oils, hydraulic fluids, spray lubricants, and specialty lubrication products for industrial, automotive, and household use."
+  },
+  {
+    "code": 89000000,
+    "path": "Live Animals",
+    "definition": "Includes all living animals sold commercially, whether for companionship, agriculture, breeding, or other purposes. Covers domestic pets, livestock, poultry, fish, reptiles, and other live creatures. Excludes animal-derived products and pet care supplies."
+  },
+  {
+    "code": 91000000,
+    "path": "Safety/Security/Surveillance",
+    "definition": "Includes products and systems designed to protect people, property, and premises from threats, intrusion, or harm. Covers security cameras, alarm systems, access control devices, safes, locks, fire detection equipment, and personal safety devices. Excludes DIY personal protective equipment."
+  },
+  {
+    "code": 92000000,
+    "path": "Storage/Haulage Containers",
+    "definition": "Includes all containers, bins, and storage solutions designed for holding, transporting, or organizing goods and materials. Covers storage boxes, crates, drums, barrels, shipping containers, pallets, and portable storage units for household, commercial, and industrial use."
+  },
+  {
+    "code": 93000000,
+    "path": "Horticulture Plants",
+    "definition": "Horticulture plants are used in plant cultivation for human use. This segment includes non-food crops, such as flowers, trees and shrubs, and grasses used in the floral industry, landscaping, and ornamental decoration. It also includes growing plants used to produce food, such as, fruits, vegetables, and mushrooms."
+  },
+  {
+    "code": 94000000,
+    "path": "Crops",
+    "definition": "Crops of cultivated plants, being seedbearing gymnosperms, free sporing cryptogams, algae and funghi, that are cultivated for human nutrition or for other useful purposes, also includes wild plants that are foraged in a systematical manner and then traded."
+  },
+  {
+    "code": 95000000,
+    "path": "Services/Vending Machines",
+    "definition": "Includes commercial services and automated vending machine systems that dispense products or provide services. Covers vending machines for food, beverages, and other goods, as well as service-based offerings such as repairs, installations, and subscription services."
+  },
+  {
+    "code": 96000000,
+    "path": "Monetary Assets",
+    "definition": "Includes financial instruments, currency-based products, and items representing monetary value. Covers gift cards, vouchers, prepaid cards, tokens, collectible coins, and other tradable financial assets intended as a store of value or medium of exchange."
+  },
+  {
+    "code": 98000000,
+    "path": "Raw Materials (Non Food)",
+    "definition": "Include all raw materials that are not classified as a final product, unprocessed or minimally processed states of the material. Exclude all food materials."
+  },
+  {
+    "code": 99000000,
+    "path": "Postmortem Products",
+    "definition": "Includes all products and supplies related to post-death care, memorial, and funeral services. Covers caskets, urns, embalming supplies, memorial plaques, grave markers, cremation products, and other mortuary-related items."
+  }
+]
